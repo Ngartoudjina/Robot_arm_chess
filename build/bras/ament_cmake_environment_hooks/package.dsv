@@ -1,0 +1,4 @@
+source;share/bras/local_setup.bash
+source;share/bras/local_setup.dsv
+source;share/bras/local_setup.sh
+source;share/bras/local_setup.zsh

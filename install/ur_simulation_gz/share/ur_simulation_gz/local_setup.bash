@@ -1,0 +1,1 @@
+/home/beingar/chess_robot_ws/build/ur_simulation_gz/ament_cmake_environment_hooks/local_setup.bash

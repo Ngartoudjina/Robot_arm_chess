@@ -1,0 +1,1 @@
+/home/beingar/chess_robot_ws/build/bras/ament_cmake_core/brasConfig-version.cmake

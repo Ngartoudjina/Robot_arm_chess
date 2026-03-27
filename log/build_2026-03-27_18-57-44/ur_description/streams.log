@@ -1,0 +1,249 @@
+[0.038s] Invoking command in '/home/beingar/chess_robot_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_Description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/beingar/chess_robot_ws/install/ur_description
+[0.210s] -- The C compiler identification is GNU 13.3.0
+[0.367s] -- The CXX compiler identification is GNU 13.3.0
+[0.415s] -- Detecting C compiler ABI info
+[0.670s] -- Detecting C compiler ABI info - done
+[0.699s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.699s] -- Detecting C compile features
+[0.700s] -- Detecting C compile features - done
+[0.736s] -- Detecting CXX compiler ABI info
+[1.042s] -- Detecting CXX compiler ABI info - done
+[1.085s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.086s] -- Detecting CXX compile features
+[1.091s] -- Detecting CXX compile features - done
+[1.106s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.642s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.871s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.041s] -- Found ament_cmake_pytest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_pytest/cmake)
+[4.424s] -- Configuring done (4.4s)
+[4.433s] -- Generating done (0.0s)
+[4.437s] -- Build files have been written to: /home/beingar/chess_robot_ws/build/ur_description
+[4.448s] Invoked command in '/home/beingar/chess_robot_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_Description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/beingar/chess_robot_ws/install/ur_description
+[4.452s] Invoking command in '/home/beingar/chess_robot_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/ur_description -- -j4 -l4
+[4.553s] Invoked command in '/home/beingar/chess_robot_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/ur_description -- -j4 -l4
+[4.557s] Invoking command in '/home/beingar/chess_robot_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/ur_description
+[4.577s] -- Install configuration: ""
+[4.578s] -- Execute custom install script
+[4.583s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/initial_positions.yaml
+[4.606s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10/default_kinematics.yaml
+[4.633s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10/joint_limits.yaml
+[4.656s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10/physical_parameters.yaml
+[4.678s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10/visual_parameters.yaml
+[4.706s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10e/default_kinematics.yaml
+[4.734s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10e/joint_limits.yaml
+[4.760s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10e/physical_parameters.yaml
+[4.787s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur10e/visual_parameters.yaml
+[4.810s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur12e/default_kinematics.yaml
+[4.839s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur12e/joint_limits.yaml
+[4.862s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur12e/physical_parameters.yaml
+[4.889s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur12e/visual_parameters.yaml
+[4.912s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur15/default_kinematics.yaml
+[4.938s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur15/joint_limits.yaml
+[4.964s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur15/physical_parameters.yaml
+[4.993s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur15/visual_parameters.yaml
+[5.025s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur16e/default_kinematics.yaml
+[5.055s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur16e/joint_limits.yaml
+[5.085s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur16e/physical_parameters.yaml
+[5.113s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur16e/visual_parameters.yaml
+[5.143s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur18/default_kinematics.yaml
+[5.174s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur18/joint_limits.yaml
+[5.204s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur18/physical_parameters.yaml
+[5.234s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur18/visual_parameters.yaml
+[5.258s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur20/default_kinematics.yaml
+[5.281s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur20/joint_limits.yaml
+[5.303s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur20/physical_parameters.yaml
+[5.326s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur20/visual_parameters.yaml
+[5.350s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3/default_kinematics.yaml
+[5.370s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3/joint_limits.yaml
+[5.388s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3/physical_parameters.yaml
+[5.407s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3/visual_parameters.yaml
+[5.429s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur30/default_kinematics.yaml
+[5.448s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur30/joint_limits.yaml
+[5.466s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur30/physical_parameters.yaml
+[5.484s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur30/visual_parameters.yaml
+[5.503s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3e/default_kinematics.yaml
+[5.526s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3e/joint_limits.yaml
+[5.546s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3e/physical_parameters.yaml
+[5.567s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur3e/visual_parameters.yaml
+[5.588s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5/default_kinematics.yaml
+[5.609s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5/joint_limits.yaml
+[5.631s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5/physical_parameters.yaml
+[5.653s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5/visual_parameters.yaml
+[5.674s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5e/default_kinematics.yaml
+[5.695s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5e/joint_limits.yaml
+[5.718s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5e/physical_parameters.yaml
+[5.741s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur5e/visual_parameters.yaml
+[5.762s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur7e/default_kinematics.yaml
+[5.785s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur7e/joint_limits.yaml
+[5.805s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur7e/physical_parameters.yaml
+[5.827s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur7e/visual_parameters.yaml
+[5.852s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur8long/default_kinematics.yaml
+[5.874s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur8long/joint_limits.yaml
+[5.896s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur8long/physical_parameters.yaml
+[5.919s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/config/ur8long/visual_parameters.yaml
+[5.941s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/launch/view_ur.launch.py
+[5.968s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/collision/base.stl
+[5.989s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/collision/forearm.stl
+[6.008s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/collision/shoulder.stl
+[6.032s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/collision/upperarm.stl
+[6.055s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist1.stl
+[6.075s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist2.stl
+[6.097s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist3.stl
+[6.119s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/visual/base.dae
+[6.141s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/visual/forearm.dae
+[6.163s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/visual/shoulder.dae
+[6.187s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/visual/upperarm.dae
+[6.207s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist1.dae
+[6.230s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist2.dae
+[6.253s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist3.dae
+[6.274s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/base.stl
+[6.294s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/forearm.stl
+[6.319s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/shoulder.stl
+[6.342s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/upperarm.stl
+[6.362s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist1.stl
+[6.381s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist2.stl
+[6.400s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist3.stl
+[6.421s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/base.dae
+[6.443s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/forearm.dae
+[6.462s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/shoulder.dae
+[6.481s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/upperarm.dae
+[6.501s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist1.dae
+[6.523s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist2.dae
+[6.548s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist3.dae
+[6.571s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/LICENSE.txt
+[6.593s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/collision/base.stl
+[6.616s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/collision/forearm.stl
+[6.642s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/collision/shoulder.stl
+[6.666s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/collision/upperarm.stl
+[6.690s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist1.stl
+[6.710s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist2.stl
+[6.735s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/collision/wrist3.stl
+[6.759s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/UR15_DIFF_8bit_2K.jpg
+[6.783s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/base.dae
+[6.805s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/forearm.dae
+[6.828s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/shoulder.dae
+[6.852s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/upperarm.dae
+[6.874s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist1.dae
+[6.896s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist2.dae
+[6.920s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur15/visual/wrist3.dae
+[6.944s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/forearm.stl
+[6.969s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/upperarm.stl
+[6.990s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/forearm.dae
+[7.010s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/upperarm.dae
+[7.032s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur18/LICENSE.txt
+[7.055s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur18/collision/forearm.stl
+[7.075s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur18/collision/upperarm.stl
+[7.097s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur18/visual/UR18_DIFF_8bit_2K.jpg
+[7.119s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur18/visual/forearm.dae
+[7.141s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur18/visual/upperarm.dae
+[7.163s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/LICENSE.txt
+[7.187s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/collision/base.stl
+[7.207s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/collision/forearm.stl
+[7.232s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/collision/shoulder.stl
+[7.254s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/collision/upperarm.stl
+[7.275s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist1.stl
+[7.296s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist2.stl
+[7.321s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/collision/wrist3.stl
+[7.343s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/UR20_DIFF_8bit_2K.png
+[7.362s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/base.dae
+[7.382s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/forearm.dae
+[7.403s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/shoulder.dae
+[7.423s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/upperarm.dae
+[7.446s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist1.dae
+[7.465s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist2.dae
+[7.485s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur20/visual/wrist3.dae
+[7.503s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/collision/base.stl
+[7.523s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/collision/forearm.stl
+[7.544s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/collision/shoulder.stl
+[7.565s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/collision/upperarm.stl
+[7.587s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist1.stl
+[7.608s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist2.stl
+[7.629s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist3.stl
+[7.654s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/visual/base.dae
+[7.676s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/visual/forearm.dae
+[7.699s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/visual/shoulder.dae
+[7.722s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/visual/upperarm.dae
+[7.745s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist1.dae
+[7.770s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist2.dae
+[7.791s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist3.dae
+[7.812s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur30/LICENSE.txt
+[7.837s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur30/collision/forearm.stl
+[7.858s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur30/collision/upperarm.stl
+[7.880s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur30/visual/UR30_DIFF_8bit_2K.png
+[7.901s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur30/visual/forearm.dae
+[7.922s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur30/visual/upperarm.dae
+[7.945s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/base.stl
+[7.970s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/forearm.stl
+[7.992s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/shoulder.stl
+[8.015s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/upperarm.stl
+[8.039s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist1.stl
+[8.061s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist2.stl
+[8.084s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist3.stl
+[8.103s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/base.dae
+[8.124s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/forearm.dae
+[8.145s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/shoulder.dae
+[8.168s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/upperarm.dae
+[8.190s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist1.dae
+[8.209s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist2.dae
+[8.233s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist3.dae
+[8.255s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/collision/base.stl
+[8.276s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/collision/forearm.stl
+[8.298s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/collision/shoulder.stl
+[8.321s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/collision/upperarm.stl
+[8.343s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist1.stl
+[8.363s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist2.stl
+[8.383s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist3.stl
+[8.403s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/visual/base.dae
+[8.424s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/visual/forearm.dae
+[8.445s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/visual/shoulder.dae
+[8.464s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/visual/upperarm.dae
+[8.482s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist1.dae
+[8.500s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist2.dae
+[8.518s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist3.dae
+[8.544s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/base.stl
+[8.566s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/forearm.stl
+[8.588s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/shoulder.stl
+[8.608s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/upperarm.stl
+[8.634s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist1.stl
+[8.655s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist2.stl
+[8.676s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist3.stl
+[8.697s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/base.dae
+[8.719s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/forearm.dae
+[8.742s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/shoulder.dae
+[8.764s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/upperarm.dae
+[8.785s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist1.dae
+[8.806s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist2.dae
+[8.827s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist3.dae
+[8.851s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur8long/LICENSE.txt
+[8.873s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur8long/collision/forearm.stl
+[8.894s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur8long/collision/upperarm.stl
+[8.914s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur8long/visual/UR8Long_DIFF_8bit_2K.jpg
+[8.938s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur8long/visual/forearm.dae
+[8.959s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/meshes/ur8long/visual/upperarm.dae
+[8.981s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/rviz/view_robot.rviz
+[9.019s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/inc/ur_common.xacro
+[9.041s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/inc/ur_joint_control.xacro
+[9.062s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/inc/ur_sensors.xacro
+[9.086s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/inc/ur_transmissions.xacro
+[9.107s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/ros2_control_mock_hardware.xacro
+[9.133s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/ur.urdf.xacro
+[9.155s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/ur_macro.xacro
+[9.176s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/urdf/ur_mocked.urdf.xacro
+[9.198s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/test/test_ur_urdf_xacro.py
+[9.219s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/test/test_view_ur_launch.py
+[9.242s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ament_index/resource_index/package_run_dependencies/ur_description
+[9.264s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ament_index/resource_index/parent_prefix_path/ur_description
+[9.287s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.sh
+[9.309s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.dsv
+[9.333s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/environment/path.sh
+[9.354s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/environment/path.dsv
+[9.373s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/local_setup.bash
+[9.391s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/local_setup.sh
+[9.409s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/local_setup.zsh
+[9.430s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/local_setup.dsv
+[9.451s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.dsv
+[9.470s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ament_index/resource_index/packages/ur_description
+[9.488s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig.cmake
+[9.506s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig-version.cmake
+[9.527s] -- Symlinking: /home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.xml
+[9.553s] Invoked command in '/home/beingar/chess_robot_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/ur_description

@@ -1,0 +1,1 @@
+/home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz/launch/ur_sim_moveit.launch.py

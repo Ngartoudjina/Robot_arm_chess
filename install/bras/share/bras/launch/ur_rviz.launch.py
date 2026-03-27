@@ -1,0 +1,1 @@
+/home/beingar/chess_robot_ws/src/bras/bras/launch/ur_rviz.launch.py

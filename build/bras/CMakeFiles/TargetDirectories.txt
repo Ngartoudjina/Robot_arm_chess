@@ -1,0 +1,9 @@
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/uninstall.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/bras_uninstall.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/test.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/edit_cache.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/rebuild_cache.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/list_install_components.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/install.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/install/local.dir
+/home/beingar/chess_robot_ws/build/bras/CMakeFiles/install/strip.dir

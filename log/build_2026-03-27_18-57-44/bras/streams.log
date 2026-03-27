@@ -1,0 +1,71 @@
+[0.035s] Invoking command in '/home/beingar/chess_robot_ws/build/bras': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/beingar/chess_robot_ws/src/bras/bras -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/beingar/chess_robot_ws/install/bras
+[0.202s] -- The C compiler identification is GNU 13.3.0
+[0.357s] -- The CXX compiler identification is GNU 13.3.0
+[0.404s] -- Detecting C compiler ABI info
+[0.656s] -- Detecting C compiler ABI info - done
+[0.681s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.682s] -- Detecting C compile features
+[0.684s] -- Detecting C compile features - done
+[0.714s] -- Detecting CXX compiler ABI info
+[1.024s] -- Detecting CXX compiler ABI info - done
+[1.068s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.068s] -- Detecting CXX compile features
+[1.073s] -- Detecting CXX compile features - done
+[1.091s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.638s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.849s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.019s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.180s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.239s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.304s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.365s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.605s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.618s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.874s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.940s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.018s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.287s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[3.336s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[3.345s] -- Found trajectory_msgs: 5.3.6 (/opt/ros/jazzy/share/trajectory_msgs/cmake)
+[3.437s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.770s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.770s] -- Configured 'flake8' exclude dirs and/or files: 
+[3.773s] -- Added test 'lint_cmake' to check CMake code style
+[3.777s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.783s] -- Added test 'xmllint' to check XML markup files
+[3.790s] -- Configuring done (3.7s)
+[3.806s] -- Generating done (0.0s)
+[3.817s] -- Build files have been written to: /home/beingar/chess_robot_ws/build/bras
+[3.846s] Invoked command in '/home/beingar/chess_robot_ws/build/bras' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/beingar/chess_robot_ws/src/bras/bras -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/beingar/chess_robot_ws/install/bras
+[3.850s] Invoking command in '/home/beingar/chess_robot_ws/build/bras': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras -- -j4 -l4
+[3.957s] Invoked command in '/home/beingar/chess_robot_ws/build/bras' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras -- -j4 -l4
+[3.982s] Invoking command in '/home/beingar/chess_robot_ws/build/bras': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras
+[4.008s] -- Install configuration: ""
+[4.009s] -- Execute custom install script
+[4.013s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/config/gz_bridge.yaml
+[4.043s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/config/ros2_controllers.yaml
+[4.075s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/camera.xacro
+[4.102s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/eye_of_hand.xacro
+[4.135s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/gazebo_control.xacro
+[4.161s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/gripper.urdf.xacro
+[4.189s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/table.urdf.xacro
+[4.217s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/workcell.urdf.xacro
+[4.242s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/launch/ur_gazebo.launch.py
+[4.269s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/launch/ur_rviz.launch.py
+[4.297s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/worlds/empty_gz.world
+[4.328s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/ament_index/resource_index/package_run_dependencies/bras
+[4.350s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/ament_index/resource_index/parent_prefix_path/bras
+[4.374s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/ament_prefix_path.sh
+[4.402s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/ament_prefix_path.dsv
+[4.430s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/path.sh
+[4.452s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/path.dsv
+[4.475s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.bash
+[4.497s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.sh
+[4.525s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.zsh
+[4.551s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.dsv
+[4.573s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/package.dsv
+[4.601s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/ament_index/resource_index/packages/bras
+[4.627s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/cmake/brasConfig.cmake
+[4.652s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/cmake/brasConfig-version.cmake
+[4.679s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/package.xml
+[4.708s] Invoked command in '/home/beingar/chess_robot_ws/build/bras' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras
