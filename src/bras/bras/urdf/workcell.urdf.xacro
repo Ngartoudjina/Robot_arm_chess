@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://wiki.ros.org/xacro" name="my_ur">
+
+    <!-- Nom et type du robot -->
+    <xacro:arg name="name" default="my_ur"/>
+    <xacro:arg name="ur_type" default="ur5"/>
+    <xacro:arg name="tf_prefix" default="" />
+   
+    <!-- importation de la macro UR-->
+    <xacro:include filename="$(find ur_description)/urdf/ur_macro.xacro"/>
+  
+    <!-- Description de ma table -->
+    <xacro:include filename= "table.urdf.xacro" />
+    <!-- GAZEBO ROS2_CONTROL-->
+    <xacro:include filename= "gazebo_control.xacro" />
+    <!-- CAMERA-->
+    <xacro:include filename = "camera.xacro"/>
+    <!-- GRIPPER -->
+    <xacro:include filename = "gripper.urdf.xacro" />
+
+  <xacro:ur_robot
+     name="$(arg name)"
+     tf_prefix="$(arg tf_prefix)"
+     parent="table_link"
+     joint_limits_parameters_file="$(find ur_description)/config/$(arg ur_type)/joint_limits.yaml"
+     kinematics_parameters_file="$(find ur_description)/config/$(arg ur_type)/default_kinematics.yaml"
+     physical_parameters_file="$(find ur_description)/config/$(arg ur_type)/physical_parameters.yaml"
+     visual_parameters_file="$(find ur_description)/config/$(arg ur_type)/visual_parameters.yaml">
+
+     <origin xyz="0 0 0.025" rpy="0 0 0" />
+
+  </xacro:ur_robot>
+
+</robot>
