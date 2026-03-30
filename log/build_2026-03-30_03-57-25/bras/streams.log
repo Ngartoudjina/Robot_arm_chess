@@ -1,0 +1,33 @@
+[0.218s] Invoking command in '/home/beingar/chess_robot_ws/build/bras': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras -- -j4 -l4
+[1.724s] Invoked command in '/home/beingar/chess_robot_ws/build/bras' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras -- -j4 -l4
+[1.761s] Invoking command in '/home/beingar/chess_robot_ws/build/bras': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras
+[1.824s] -- Install configuration: ""
+[1.826s] -- Execute custom install script
+[1.837s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/config/gz_bridge.yaml
+[1.843s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/config/ros2_controllers.yaml
+[1.846s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/camera.xacro
+[1.847s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/eye_of_hand.xacro
+[1.849s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/gazebo_control.xacro
+[1.854s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/gripper.urdf.xacro
+[1.857s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/table.urdf.xacro
+[1.859s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/workcell.urdf
+[1.938s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/workcell.urdf.xacro
+[1.942s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/launch/ur_gazebo.launch.py
+[1.943s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/launch/ur_rviz.launch.py
+[1.945s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/worlds/empty_gz.world
+[1.949s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/ament_index/resource_index/package_run_dependencies/bras
+[1.955s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/ament_index/resource_index/parent_prefix_path/bras
+[1.958s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/ament_prefix_path.sh
+[1.961s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/ament_prefix_path.dsv
+[1.961s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/path.sh
+[1.964s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/environment/path.dsv
+[1.967s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.bash
+[1.973s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.sh
+[1.973s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.zsh
+[1.976s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/local_setup.dsv
+[1.977s] -- Symlinking: /home/beingar/chess_robot_ws/install/bras/share/bras/package.dsv
+[2.033s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/ament_index/resource_index/packages/bras
+[2.036s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/cmake/brasConfig.cmake
+[2.040s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/cmake/brasConfig-version.cmake
+[2.041s] -- Up-to-date symlink: /home/beingar/chess_robot_ws/install/bras/share/bras/package.xml
+[2.049s] Invoked command in '/home/beingar/chess_robot_ws/build/bras' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras

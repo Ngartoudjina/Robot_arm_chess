@@ -1,0 +1,376 @@
+[1.226s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[1.227s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7bdf126cd730>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7bdf126cd460>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7bdf126cd460>>, mixin_verb=('build',))
+[1.697s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.697s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.697s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.698s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.698s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.699s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.699s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/beingar/chess_robot_ws'
+[1.700s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.700s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.700s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.857s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.858s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.858s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.858s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.858s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.859s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.860s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.860s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.861s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.862s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.863s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.863s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.864s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.864s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.865s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.865s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.866s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.866s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.866s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.867s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.868s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.869s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extensions ['ignore', 'ignore_ament_install']
+[1.870s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'ignore'
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'ignore_ament_install'
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extensions ['colcon_pkg']
+[1.871s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'colcon_pkg'
+[1.872s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extensions ['colcon_meta']
+[1.872s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'colcon_meta'
+[1.872s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extensions ['ros']
+[1.872s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'ros'
+[1.874s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extensions ['cmake', 'python']
+[1.875s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'cmake'
+[1.875s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'python'
+[1.875s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extensions ['python_setup_py']
+[1.877s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras) by extension 'python_setup_py'
+[1.878s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extensions ['ignore', 'ignore_ament_install']
+[1.879s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extension 'ignore'
+[1.880s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extension 'ignore_ament_install'
+[1.880s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extensions ['colcon_pkg']
+[1.880s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extension 'colcon_pkg'
+[1.881s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extensions ['colcon_meta']
+[1.881s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extension 'colcon_meta'
+[1.881s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extensions ['ros']
+[1.881s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_Description) by extension 'ros'
+[1.914s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bras/Universal_Robots_ROS2_Description' with type 'ros.ament_cmake' and name 'ur_description'
+[1.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extensions ['ignore', 'ignore_ament_install']
+[1.915s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'ignore'
+[1.915s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'ignore_ament_install'
+[1.915s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extensions ['colcon_pkg']
+[1.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'colcon_pkg'
+[1.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extensions ['colcon_meta']
+[1.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'colcon_meta'
+[1.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extensions ['ros']
+[1.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'ros'
+[1.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extensions ['cmake', 'python']
+[1.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'cmake'
+[1.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'python'
+[1.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extensions ['python_setup_py']
+[1.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation) by extension 'python_setup_py'
+[1.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extensions ['ignore', 'ignore_ament_install']
+[1.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extension 'ignore'
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extension 'ignore_ament_install'
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extensions ['colcon_pkg']
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extension 'colcon_pkg'
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extensions ['colcon_meta']
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extension 'colcon_meta'
+[1.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extensions ['ros']
+[1.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz) by extension 'ros'
+[1.933s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz' with type 'ros.ament_cmake' and name 'ur_simulation_gz'
+[1.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extensions ['ignore', 'ignore_ament_install']
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extension 'ignore'
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extension 'ignore_ament_install'
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extensions ['colcon_pkg']
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extension 'colcon_pkg'
+[1.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extensions ['colcon_meta']
+[1.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extension 'colcon_meta'
+[1.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extensions ['ros']
+[1.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/bras) by extension 'ros'
+[1.938s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bras/bras' with type 'ros.ament_cmake' and name 'bras'
+[1.938s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extensions ['ignore', 'ignore_ament_install']
+[1.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'ignore'
+[1.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'ignore_ament_install'
+[1.940s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extensions ['colcon_pkg']
+[1.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'colcon_pkg'
+[1.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extensions ['colcon_meta']
+[1.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'colcon_meta'
+[1.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extensions ['ros']
+[1.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'ros'
+[1.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extensions ['cmake', 'python']
+[1.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'cmake'
+[1.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'python'
+[1.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extensions ['python_setup_py']
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras/images) by extension 'python_setup_py'
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[1.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extension 'ignore'
+[1.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extension 'ignore_ament_install'
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extensions ['colcon_pkg']
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extension 'colcon_pkg'
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extensions ['colcon_meta']
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extension 'colcon_meta'
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extensions ['ros']
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(src/bras_moveit_config) by extension 'ros'
+[1.949s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bras_moveit_config' with type 'ros.ament_cmake' and name 'bras_moveit_config'
+[1.949s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.949s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.950s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.950s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.950s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.221s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.261s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/beingar/chess_robot_ws/install
+[2.274s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 442 installed packages in /opt/ros/jazzy
+[2.280s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.650s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'ur_description' is in: /home/beingar/chess_robot_ws/install/ur_description, /opt/ros/jazzy
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding ur_description
+
+This may be promoted to an error in a future release of colcon-override-check.
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'cmake_args' from command line to 'None'
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'cmake_target' from command line to 'None'
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'cmake_clean_cache' from command line to 'False'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'cmake_clean_first' from command line to 'False'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'cmake_force_configure' from command line to 'False'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'ament_cmake_args' from command line to 'None'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'catkin_cmake_args' from command line to 'None'
+[2.657s] Level 5:colcon.colcon_core.verb:set package 'bras' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.657s] DEBUG:colcon.colcon_core.verb:Building package 'bras' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/beingar/chess_robot_ws/build/bras', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/beingar/chess_robot_ws/install/bras', 'merge_install': False, 'path': '/home/beingar/chess_robot_ws/src/bras/bras', 'symlink_install': True, 'test_result_base': None}
+[2.660s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_args' from command line to 'None'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target' from command line to 'None'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_cache' from command line to 'False'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_first' from command line to 'False'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_force_configure' from command line to 'False'
+[2.662s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'ament_cmake_args' from command line to 'None'
+[2.662s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_cmake_args' from command line to 'None'
+[2.662s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.662s] DEBUG:colcon.colcon_core.verb:Building package 'ur_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/beingar/chess_robot_ws/build/ur_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/beingar/chess_robot_ws/install/ur_description', 'merge_install': False, 'path': '/home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_Description', 'symlink_install': True, 'test_result_base': None}
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'cmake_args' from command line to 'None'
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'cmake_target' from command line to 'None'
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[2.664s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[2.665s] Level 5:colcon.colcon_core.verb:set package 'bras_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.665s] DEBUG:colcon.colcon_core.verb:Building package 'bras_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/beingar/chess_robot_ws/build/bras_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/beingar/chess_robot_ws/install/bras_moveit_config', 'merge_install': False, 'path': '/home/beingar/chess_robot_ws/src/bras_moveit_config', 'symlink_install': True, 'test_result_base': None}
+[2.666s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'cmake_args' from command line to 'None'
+[2.666s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'cmake_target' from command line to 'None'
+[2.666s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.666s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'cmake_clean_cache' from command line to 'False'
+[2.666s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'cmake_clean_first' from command line to 'False'
+[2.666s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'cmake_force_configure' from command line to 'False'
+[2.667s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'ament_cmake_args' from command line to 'None'
+[2.667s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'catkin_cmake_args' from command line to 'None'
+[2.667s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.667s] DEBUG:colcon.colcon_core.verb:Building package 'ur_simulation_gz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/beingar/chess_robot_ws/build/ur_simulation_gz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/beingar/chess_robot_ws/install/ur_simulation_gz', 'merge_install': False, 'path': '/home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz', 'symlink_install': True, 'test_result_base': None}
+[2.667s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.670s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.671s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/beingar/chess_robot_ws/src/bras/bras' with build type 'ament_cmake'
+[2.671s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/beingar/chess_robot_ws/src/bras/bras'
+[2.737s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.738s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.738s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.763s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_Description' with build type 'ament_cmake'
+[2.764s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_Description'
+[2.765s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.766s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.822s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/bras': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras -- -j4 -l4
+[2.855s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/ur_description -- -j4 -l4
+[3.138s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/ur_description -- -j4 -l4
+[3.201s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/ur_description
+[3.209s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/bras' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras -- -j4 -l4
+[3.218s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/bras': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras
+[3.424s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bras)
+[3.434s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/bras' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras
+[3.534s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras' for CMake module files
+[3.549s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras' for CMake config files
+[3.552s] Level 1:colcon.colcon_core.shell:create_environment_hook('bras', 'cmake_prefix_path')
+[3.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras/share/bras/hook/cmake_prefix_path.ps1'
+[3.556s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/bras/share/bras/hook/cmake_prefix_path.dsv'
+[3.559s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras/share/bras/hook/cmake_prefix_path.sh'
+[3.565s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/bin'
+[3.566s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/lib/pkgconfig/bras.pc'
+[3.568s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/lib/python3.12/site-packages'
+[3.571s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/bin'
+[3.573s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.ps1'
+[3.579s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/bras/share/bras/package.dsv'
+[3.583s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.sh'
+[3.589s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.bash'
+[3.594s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.zsh'
+[3.598s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/bras/share/colcon-core/packages/bras)
+[3.603s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bras)
+[3.604s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras' for CMake module files
+[3.609s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras' for CMake config files
+[3.615s] Level 1:colcon.colcon_core.shell:create_environment_hook('bras', 'cmake_prefix_path')
+[3.618s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras/share/bras/hook/cmake_prefix_path.ps1'
+[3.620s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/bras/share/bras/hook/cmake_prefix_path.dsv'
+[3.621s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras/share/bras/hook/cmake_prefix_path.sh'
+[3.626s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/bin'
+[3.626s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/lib/pkgconfig/bras.pc'
+[3.628s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/lib/python3.12/site-packages'
+[3.630s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras/bin'
+[3.631s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.ps1'
+[3.633s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/bras/share/bras/package.dsv'
+[3.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.sh'
+[3.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.bash'
+[3.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras/share/bras/package.zsh'
+[3.643s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/bras/share/colcon-core/packages/bras)
+[3.646s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/beingar/chess_robot_ws/src/bras_moveit_config' with build type 'ament_cmake'
+[3.647s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/beingar/chess_robot_ws/src/bras_moveit_config'
+[3.648s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.649s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.682s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[3.684s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description' for CMake module files
+[3.686s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/ur_description
+[3.688s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description' for CMake config files
+[3.703s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[3.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[3.707s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[3.711s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[3.714s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/bin'
+[3.715s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/lib/pkgconfig/ur_description.pc'
+[3.716s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/lib/python3.12/site-packages'
+[3.717s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/bin'
+[3.718s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.ps1'
+[3.720s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.dsv'
+[3.724s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.sh'
+[3.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.bash'
+[3.729s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.zsh'
+[3.731s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/ur_description/share/colcon-core/packages/ur_description)
+[3.733s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[3.734s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description' for CMake module files
+[3.736s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description' for CMake config files
+[3.748s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[3.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[3.751s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[3.752s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[3.754s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/bin'
+[3.755s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/lib/pkgconfig/ur_description.pc'
+[3.757s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/lib/python3.12/site-packages'
+[3.759s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_description/bin'
+[3.760s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.ps1'
+[3.763s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.dsv'
+[3.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.sh'
+[3.767s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.bash'
+[3.769s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_description/share/ur_description/package.zsh'
+[3.770s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/ur_description/share/colcon-core/packages/ur_description)
+[3.774s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz' with build type 'ament_cmake'
+[3.774s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/beingar/chess_robot_ws/src/bras/Universal_Robots_ROS2_GZ_Simulation/ur_simulation_gz'
+[3.775s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.776s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.834s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/bras_moveit_config': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/bras:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/ur_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras_moveit_config -- -j4 -l4
+[3.868s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/ur_simulation_gz': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/ur_description:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/bras:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/ur_simulation_gz -- -j4 -l4
+[4.080s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/bras_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/bras:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/ur_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/bras_moveit_config -- -j4 -l4
+[4.086s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/bras_moveit_config': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/bras:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/ur_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras_moveit_config
+[4.111s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/ur_simulation_gz' returned '0': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/ur_description:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/bras:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/beingar/chess_robot_ws/build/ur_simulation_gz -- -j4 -l4
+[4.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/beingar/chess_robot_ws/build/ur_simulation_gz': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/ur_description:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/bras:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/ur_simulation_gz
+[4.257s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bras_moveit_config)
+[4.258s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config' for CMake module files
+[4.264s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/bras_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/bras:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/ur_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/bras_moveit_config
+[4.267s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config' for CMake config files
+[4.268s] Level 1:colcon.colcon_core.shell:create_environment_hook('bras_moveit_config', 'cmake_prefix_path')
+[4.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/hook/cmake_prefix_path.ps1'
+[4.271s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/hook/cmake_prefix_path.dsv'
+[4.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/hook/cmake_prefix_path.sh'
+[4.276s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/bin'
+[4.276s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/lib/pkgconfig/bras_moveit_config.pc'
+[4.277s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/lib/python3.12/site-packages'
+[4.279s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/bin'
+[4.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.ps1'
+[4.281s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.dsv'
+[4.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.sh'
+[4.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.bash'
+[4.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.zsh'
+[4.287s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/bras_moveit_config/share/colcon-core/packages/bras_moveit_config)
+[4.290s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bras_moveit_config)
+[4.290s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config' for CMake module files
+[4.294s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config' for CMake config files
+[4.296s] Level 1:colcon.colcon_core.shell:create_environment_hook('bras_moveit_config', 'cmake_prefix_path')
+[4.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/hook/cmake_prefix_path.ps1'
+[4.298s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/hook/cmake_prefix_path.dsv'
+[4.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/hook/cmake_prefix_path.sh'
+[4.302s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/bin'
+[4.302s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/lib/pkgconfig/bras_moveit_config.pc'
+[4.304s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/lib/python3.12/site-packages'
+[4.307s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/bras_moveit_config/bin'
+[4.308s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.ps1'
+[4.343s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.dsv'
+[4.345s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.sh'
+[4.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.bash'
+[4.349s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/bras_moveit_config/share/bras_moveit_config/package.zsh'
+[4.351s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/bras_moveit_config/share/colcon-core/packages/bras_moveit_config)
+[4.356s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_simulation_gz)
+[4.357s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz' for CMake module files
+[4.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/beingar/chess_robot_ws/build/ur_simulation_gz' returned '0': CMAKE_PREFIX_PATH=/home/beingar/chess_robot_ws/install/ur_description:/home/beingar/chess_robot_ws/install/bras_moveit_config:/home/beingar/chess_robot_ws/install/ur_simulation_gz:/home/beingar/chess_robot_ws/install/bras:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/beingar/chess_robot_ws/build/ur_simulation_gz
+[4.362s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz' for CMake config files
+[4.364s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_simulation_gz', 'cmake_prefix_path')
+[4.364s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/hook/cmake_prefix_path.ps1'
+[4.366s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/hook/cmake_prefix_path.dsv'
+[4.367s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/hook/cmake_prefix_path.sh'
+[4.369s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/bin'
+[4.369s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/lib/pkgconfig/ur_simulation_gz.pc'
+[4.370s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/lib/python3.12/site-packages'
+[4.373s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/bin'
+[4.375s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.ps1'
+[4.377s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.dsv'
+[4.378s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.sh'
+[4.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.bash'
+[4.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.zsh'
+[4.383s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/colcon-core/packages/ur_simulation_gz)
+[4.384s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_simulation_gz)
+[4.385s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz' for CMake module files
+[4.387s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz' for CMake config files
+[4.388s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_simulation_gz', 'cmake_prefix_path')
+[4.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/hook/cmake_prefix_path.ps1'
+[4.392s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/hook/cmake_prefix_path.dsv'
+[4.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/hook/cmake_prefix_path.sh'
+[4.398s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/bin'
+[4.398s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/lib/pkgconfig/ur_simulation_gz.pc'
+[4.399s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/lib/python3.12/site-packages'
+[4.402s] Level 1:colcon.colcon_core.environment:checking '/home/beingar/chess_robot_ws/install/ur_simulation_gz/bin'
+[4.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.ps1'
+[4.406s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.dsv'
+[4.408s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.sh'
+[4.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.bash'
+[4.413s] INFO:colcon.colcon_core.shell:Creating package script '/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/ur_simulation_gz/package.zsh'
+[4.415s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/beingar/chess_robot_ws/install/ur_simulation_gz/share/colcon-core/packages/ur_simulation_gz)
+[4.416s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.417s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.417s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.417s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.519s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.519s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.520s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.577s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.578s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/beingar/chess_robot_ws/install/local_setup.ps1'
+[4.589s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/beingar/chess_robot_ws/install/_local_setup_util_ps1.py'
+[4.594s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/beingar/chess_robot_ws/install/setup.ps1'
+[4.599s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/beingar/chess_robot_ws/install/local_setup.sh'
+[4.614s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/beingar/chess_robot_ws/install/_local_setup_util_sh.py'
+[4.616s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/beingar/chess_robot_ws/install/setup.sh'
+[4.623s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/beingar/chess_robot_ws/install/local_setup.bash'
+[4.638s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/beingar/chess_robot_ws/install/setup.bash'
+[4.644s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/beingar/chess_robot_ws/install/local_setup.zsh'
+[4.652s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/beingar/chess_robot_ws/install/setup.zsh'

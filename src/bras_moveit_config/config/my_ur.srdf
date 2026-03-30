@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<robot name="my_ur">
+
+  <group name="arm">
+    <chain base_link="base_link" tip_link="tool0"/>
+  </group>
+
+  <group name="gripper">
+    <joint name="left_finger_joint"/>
+    <joint name="right_finger_joint"/>
+  </group>
+
+  <end_effector name="gripper_ee" parent_link="tool0" group="gripper" parent_group="arm"/>
+
+  <!-- Pose home : bras leve vers le haut, hors de la table -->
+  <group_state name="home" group="arm">
+    <joint name="shoulder_pan_joint"  value="0"/>
+    <joint name="shoulder_lift_joint" value="-1.5707"/>
+    <joint name="elbow_joint"         value="0"/>
+    <joint name="wrist_1_joint"       value="-1.5707"/>
+    <joint name="wrist_2_joint"       value="0"/>
+    <joint name="wrist_3_joint"       value="0"/>
+  </group_state>
+
+  <group_state name="ready" group="arm">
+    <joint name="shoulder_pan_joint"  value="0"/>
+    <joint name="shoulder_lift_joint" value="-1.0"/>
+    <joint name="elbow_joint"         value="1.0"/>
+    <joint name="wrist_1_joint"       value="-1.5707"/>
+    <joint name="wrist_2_joint"       value="0"/>
+    <joint name="wrist_3_joint"       value="0"/>
+  </group_state>
+
+  <group_state name="gripper_open" group="gripper">
+    <joint name="left_finger_joint"  value="0.04"/>
+    <joint name="right_finger_joint" value="0.04"/>
+  </group_state>
+
+  <group_state name="gripper_closed" group="gripper">
+    <joint name="left_finger_joint"  value="0.0"/>
+    <joint name="right_finger_joint" value="0.0"/>
+  </group_state>
+
+  <!-- Collisions desactivees entre liens adjacents -->
+  <disable_collisions link1="base_link"         link2="base_link_inertia"   reason="Adjacent"/>
+  <disable_collisions link1="base_link_inertia" link2="shoulder_link"       reason="Adjacent"/>
+  <disable_collisions link1="shoulder_link"     link2="upper_arm_link"      reason="Adjacent"/>
+  <disable_collisions link1="upper_arm_link"    link2="forearm_link"        reason="Adjacent"/>
+  <disable_collisions link1="forearm_link"      link2="wrist_1_link"        reason="Adjacent"/>
+  <disable_collisions link1="wrist_1_link"      link2="wrist_2_link"        reason="Adjacent"/>
+  <disable_collisions link1="wrist_2_link"      link2="wrist_3_link"        reason="Adjacent"/>
+  <disable_collisions link1="wrist_3_link"      link2="flange"              reason="Adjacent"/>
+  <disable_collisions link1="flange"            link2="tool0"               reason="Adjacent"/>
+  <disable_collisions link1="tool0"             link2="gripper_base"        reason="Adjacent"/>
+  <disable_collisions link1="tool0"             link2="camera_link"         reason="Adjacent"/>
+  <disable_collisions link1="gripper_base"      link2="left_finger"         reason="Adjacent"/>
+  <disable_collisions link1="gripper_base"      link2="right_finger"        reason="Adjacent"/>
+  <disable_collisions link1="camera_link"       link2="camera_link_optical" reason="Adjacent"/>
+
+  <!-- Collisions desactivees entre liens proches -->
+  <disable_collisions link1="gripper_base"   link2="wrist_3_link"   reason="Adjacent"/>
+  <disable_collisions link1="gripper_base"   link2="wrist_2_link"   reason="Never"/>
+  <disable_collisions link1="gripper_base"   link2="camera_link"    reason="Never"/>
+  <disable_collisions link1="left_finger"    link2="right_finger"   reason="Never"/>
+  <disable_collisions link1="left_finger"    link2="camera_link"    reason="Never"/>
+  <disable_collisions link1="right_finger"   link2="camera_link"    reason="Never"/>
+
+  <!-- Collisions desactivees avec la table (position de travail normale) -->
+  <disable_collisions link1="table_link"  link2="base_link"       reason="Adjacent"/>
+  <disable_collisions link1="table_link"  link2="pied1"           reason="Never"/>
+  <disable_collisions link1="table_link"  link2="pied2"           reason="Never"/>
+  <disable_collisions link1="table_link"  link2="pied3"           reason="Never"/>
+  <disable_collisions link1="table_link"  link2="pied4"           reason="Never"/>
+  <disable_collisions link1="table_link"  link2="wrist_2_link"    reason="Never"/>
+  <disable_collisions link1="table_link"  link2="wrist_3_link"    reason="Never"/>
+  <disable_collisions link1="table_link"  link2="gripper_base"    reason="Never"/>
+  <disable_collisions link1="table_link"  link2="left_finger"     reason="Never"/>
+  <disable_collisions link1="table_link"  link2="right_finger"    reason="Never"/>
+  <disable_collisions link1="table_link"  link2="camera_link"     reason="Never"/>
+  <disable_collisions link1="table_link"  link2="flange"          reason="Never"/>
+  <disable_collisions link1="table_link"  link2="tool0"           reason="Never"/>
+
+</robot>

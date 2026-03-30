@@ -1,0 +1,1 @@
+bras;moveit_ros_move_group;moveit_ros_planning_interface;moveit_simple_controller_manager;kdl_kinematics_plugin;robot_state_publisher;joint_state_publisher_gui;rviz2;xacro

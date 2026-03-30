@@ -5,6 +5,7 @@
 /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/gazebo_control.xacro
 /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/gripper.urdf.xacro
 /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/table.urdf.xacro
+/home/beingar/chess_robot_ws/install/bras/share/bras/urdf/workcell.urdf
 /home/beingar/chess_robot_ws/install/bras/share/bras/urdf/workcell.urdf.xacro
 /home/beingar/chess_robot_ws/install/bras/share/bras/launch/ur_gazebo.launch.py
 /home/beingar/chess_robot_ws/install/bras/share/bras/launch/ur_rviz.launch.py

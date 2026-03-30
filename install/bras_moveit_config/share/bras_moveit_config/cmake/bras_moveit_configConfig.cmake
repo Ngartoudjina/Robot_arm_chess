@@ -1,0 +1,1 @@
+/home/beingar/chess_robot_ws/build/bras_moveit_config/ament_cmake_core/bras_moveit_configConfig.cmake

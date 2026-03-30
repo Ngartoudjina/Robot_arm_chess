@@ -8,6 +8,10 @@
     <material name="red">
         <color rgba ="1 0 0 1" />
     </material>
+    
+    <material name="blue">
+        <color rgba ="0 0 1 1" />
+    </material>
 <link name="world">
 </link>
 
@@ -18,7 +22,7 @@
 <joint name= "table_surface_joint" type="fixed">
     <parent link="world"/>
     <child link="table_link"/>
-    <origin xyz = "0 0 1"/>
+    <origin xyz = "0 0 2.0"/>
 </joint>
 
 <link name = "table_link">
@@ -44,7 +48,7 @@
 <joint name="pied1_joint" type="fixed">
     <parent link="world"/>
     <child link="pied1"/>
-    <origin xyz = "0.475 0.475 0.475"/>
+    <origin xyz = "0.475 0.475 1.5"/>
 </joint>
 
 <link name="pied1">
@@ -69,7 +73,7 @@
 <joint name="pied2_joint" type="fixed">
     <parent link="world"/>
     <child link="pied2"/>
-    <origin xyz = "-0.475 0.475 0.475"/>
+    <origin xyz = "-0.475 0.475 1.5"/>
 </joint>
 
 <link name="pied2">
@@ -94,7 +98,7 @@
 <joint name="pied3_joint" type="fixed">
     <parent link="world"/>
     <child link="pied3"/>
-    <origin xyz = "-0.475 -0.475 0.475"/>
+    <origin xyz = "-0.475 -0.475 1.5"/>
 </joint>
 
 <link name="pied3">
@@ -119,7 +123,7 @@
 <joint name="pied4_joint" type="fixed">
     <parent link="world"/>
     <child link="pied4"/>
-    <origin xyz = "0.475 -0.475 0.475"/>
+    <origin xyz = "0.475 -0.475 1.5"/>
 </joint>
 
 <link name="pied4">
@@ -140,12 +144,35 @@
     </inertial>
 </link>
 
-    <gazebo reference="surface_table">
-        <material>Gazebo/White</material>
-    </gazebo>
+<joint name="pick_joint" type="fixed">
+    <parent link="world"/>
+    <child link="pick" />
+    <origin xyz="0.5 0.5 2.05"/>
+</joint>
+
+<link name="pick">
+    <visual>
+        <geometry>
+             <box size="0.05 0.05 0.05"/>
+        </geometry>
+        <material name="blue" />
+    </visual>
+    <collision>
+        <geometry>
+             <box size="0.05 0.05 0.05"/>
+        </geometry>
+    </collision>
+    <inertial>
+        <mass value="0.02"/>
+        <inertia ixx="0.1" ixy="0" ixz="0" iyy="0.1" iyz="0" izz="0.1"/>
+    </inertial>
+</link>
+
+    <gazebo reference="table_link"><material>Gazebo/White</material></gazebo>
     <gazebo reference="pied1"> <material>Gazebo/White</material> </gazebo>
     <gazebo reference="pied2"> <material>Gazebo/White</material> </gazebo>
     <gazebo reference="pied3"> <material>Gazebo/White</material> </gazebo>
     <gazebo reference="pied4"> <material>Gazebo/White</material> </gazebo>
+    <gazebo reference="pick"> <material>Gazebo/Blue</material> </gazebo>
     
 </robot>
